@@ -1,0 +1,6 @@
+{
+  "name": "Edrevel - Skills Intelligence",
+  "description": "Interactive command canvas and plain-language intelligence engine for managing workforce skills, safety compliance, and role readiness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
